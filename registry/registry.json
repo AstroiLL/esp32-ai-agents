@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-06-26T21:59:46",
+  "updated": "2026-06-27T23:00:00",
   "devices": {
     "esp-s3-01": {
       "type": "esp32-s3-devkitc1",
@@ -164,6 +164,22 @@
       "auto_skills": {},
       "device_dir": "devices/esp-cam-02",
       "notes": "ESP32-S3-CAM v1.3 GOOUUU, OV3660 camera. Arduino camera firmware. Web UI at http://10.10.10.248/"
+    },
+    "k230": {
+      "type": "k230",
+      "firmware": "pending (CanMV MicroPython)",
+      "firmware_version": "pending",
+      "mac": "pending",
+      "ip": "pending",
+      "status": "research",
+      "last_seen": null,
+      "hardware": {
+        "chip": "Kendryte K230 (dual RISC-V C908 + KPU)",
+        "flash_mb": 0,
+        "psram_mb": 0,
+        "usb_port": "USB Type-C"
+      },
+      "notes": "Plata ne poluchena. Issledovanie zaversheno."
     }
   }
 }
