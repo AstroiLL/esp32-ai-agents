@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "updated": "2026-06-26T21:59:46",
+  "devices": {
+    "esp-s3-01": {
+      "type": "esp32-s3-devkitc1",
+      "firmware": "micropython",
+      "firmware_version": "v1.26.1",
+      "mac": "e0:72:a1:d7:2b:a0",
+      "ip": "10.10.10.249",
+      "wifi_ssid": "Python",
+      "status": "online",
+      "last_seen": "2026-06-25T20:00:00",
+      "hardware": {
+        "chip": "ESP32-S3 N16R8",
+        "flash_mb": 16,
+        "psram_mb": 8,
+        "usb_port": "COM (CH343)"
+      },
+      "pins": {
+        "allowed_output": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          21,
+          38,
+          39,
+          40,
+          41,
+          42,
+          48
+        ],
+        "allowed_input": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          21,
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "allowed_adc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "special": {
+          "48": "WS2812 RGB LED"
+        }
+      },
+      "sensors": [],
+      "actuators": [],
+      "skills": [
+        "ping",
+        "pin_set",
+        "pin_get",
+        "adc_read",
+        "wifi_status",
+        "heartbeat",
+        "list_skills",
+        "reboot",
+        "set_led_color",
+        "get_led_color",
+        "led_off",
+        "rainbow",
+        "stop_rainbow",
+        "ota_write",
+        "ota_read",
+        "ota_list",
+        "ota_reboot"
+      ],
+      "ota_enabled": true,
+      "auto_skills": {
+        "rainbow": {
+          "duration": 10,
+          "brightness": 0.3
+        }
+      },
+      "device_dir": "devices/esp-s3-01",
+      "notes": "Тестовая плата на столе"
+    },
+    "esp-cam-02": {
+      "type": "esp32-s3-cam-goouuu-v13",
+      "firmware": "arduino-esp32-camera",
+      "firmware_version": "Goouuu-CAM-WebServer (PlatformIO)",
+      "mac": "14:c1:9f:2e:27:dc",
+      "ip": "10.10.10.248",
+      "wifi_ssid": "Python",
+      "status": "online",
+      "last_seen": "2026-06-26T21:59:46",
+      "hardware": {
+        "chip": "ESP32-S3 QFN56 rev v0.2",
+        "psram": "8MB OK (Arduino framework manages PSRAM automatically)",
+        "usb_port": "USB-TTL CH340 (/dev/ttyUSB1)",
+        "camera": "OV3660 - JPEG capture confirmed working",
+        "micropython_target": "n/a",
+        "firmware_url": "https://github.com/zhuhai-esp/ESP32-S3-Goouuu-Cam",
+        "firmware_type": "Arduino (ESP-IDF) + esp32-camera driver",
+        "cam_services": "HTTP port 80 (web UI + control) + MJPEG port 81 (stream) + WebSocket /ws"
+      },
+      "pins": {
+        "allowed_output": [],
+        "allowed_input": [],
+        "allowed_adc": [],
+        "special": {
+          "4": "CAM_SIOD / SCCB SDA",
+          "5": "CAM_SIOC / SCCB SCL",
+          "6": "CAM_VSYNC",
+          "7": "CAM_HREF",
+          "8": "CAM_Y4 / D2",
+          "9": "CAM_Y3 / D1",
+          "10": "CAM_Y5 / D3",
+          "11": "CAM_Y2 / D0",
+          "12": "CAM_Y6 / D4",
+          "13": "CAM_PCLK",
+          "15": "CAM_XCLK",
+          "16": "CAM_Y9 / D7",
+          "17": "CAM_Y8 / D6",
+          "18": "CAM_Y7 / D5",
+          "camera": "OV3660 detected: SCCB addr 0x3c, PID 0x3660"
+        }
+      },
+      "sensors": [
+        "OV3660 camera (SCCB/I2C address 0x3c, PID 0x3660)"
+      ],
+      "actuators": [],
+      "skills": [
+        "camera web ui (port 80)",
+        "mjpeg stream (port 81)",
+        "websocket control (/ws)"
+      ],
+      "ota_enabled": false,
+      "auto_skills": {},
+      "device_dir": "devices/esp-cam-02",
+      "notes": "ESP32-S3-CAM v1.3 GOOUUU, OV3660 camera. Arduino camera firmware. Web UI at http://10.10.10.248/"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+# Secrets
+.env
+
+# Per-device configs (contain WiFi/MQTT secrets)
+devices/*/config.py
+devices/*/manifest.json
+
+# Arduino build artifacts & secrets
+devices/*/arduino-cam/
+arduino-cam/
+
+# PlatformIO build
+**/.pio/
+
+# Firmware binaries
+.firmware*.bin
+
+# Venv
+.venv/
+
+# Runtime state
+.state/
+.**.state/
+
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+docker/passwd
+docker/mosquitto_data/
+docker/mosquitto_log/
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
