@@ -19,15 +19,17 @@ K230 — новейший SoC от Canaan (NASDAQ: CAN), серия Kendryte® A
 | CPU 0 | 64-bit RISC-V C908 | 800 MHz | Linux, 64GCB |
 
 ### KPU (Neural Processor)
+- **TOPS:** ~1 TOPS @ INT8 (официально)
 - INT8 / INT16 точность
 - Weight sparse compression
-- **Производительность типовых сетей:**
-  - ResNet-50: ≥85 fps @INT8
-  - MobileNet-v2: ≥670 fps @INT8
-  - YOLOv5s: ≥38 fps @INT8
-- Поддержка фреймворков: **TVM / TensorFlow / PyTorch / ONNX**
+- **Производительность типовых сетей (INT8):**
+  - ResNet-50: ≥85 fps
+  - MobileNet-v2: ≥670 fps
+  - YOLOv5s: ≥38 fps
+- Поддержка фреймворков: **TVM / TensorFlow / PyTorch / ONNX / PaddlePaddle**
+- 100+ ONNX операторов (Conv, BatchNorm, Pooling, LSTM, MatMul, Resize, Transpose, Softmax и др.)
 - Квантование с потерями <1%
-- Инструменты: квантизация + профилирование
+- Инструменты: nncase + AI Cube (квантование + профилирование)
 
 ### Память
 - DRAM: DDR3L / LPDDR3 / LPDDR4, 16/32-bit
@@ -108,8 +110,8 @@ K230 — новейший SoC от Canaan (NASDAQ: CAN), серия Kendryte® A
 
 ## Доступные платы
 
-### K230 DEMO BOARD
-- Полноценная плата для разработки
+### K230 DEMO BOARD (Canaan)
+- Полноценная плата для разработки от Canaan
 - Чип: K230-USIP (SIP, 128MB LPDDR4 встроена)
 - Внешняя LPDDR3: 4Gbit, 32-bit
 - eMMC: 4GB Samsung KLM4G1FETE-B041
@@ -123,15 +125,20 @@ K230 — новейший SoC от Canaan (NASDAQ: CAN), серия Kendryte® A
 - Boot: DIP-переключатель (4 режима: NOR flash / SD / eMMC / SPI NAND)
 - Питание: DC 5V 2A
 
-### CanMV K230
-- Версия для CanMV (MicroPython + OpenMV)
-- Сайт: https://github.com/kendryte/canmv_k230
-- Образы: `*_micropython_*.img.gz`
-- Загрузка с SD-карты (dd под Linux)
+### CanMV K230 (MuseLab / Canaan)
+- Готовая dev-плата для CanMV MicroPython
+- Доступна на Aliexpress, Taobao
+- Цена: ~$20-35 (в зависимости от комплектации)
 
-### K230-USIP (чип)
-- SIP-версия со встроенной 128MB 16-bit LPDDR4@3200Mbps
-- Корпус 11×11mm
+### K230D-Zero
+- Ультрабюджетная плата
+- Цена: ~$10-15
+
+### Сторонние платы
+- **Banana Pi BPI-K230** — полноценная плата с Ethernet, WiFi, HDMI
+- **LILYGO T-K230** — компактная плата с камерой (аналог ESP32-CAM)
+
+## Питание
 
 ## Софт / SDK
 
