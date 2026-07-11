@@ -9,6 +9,7 @@
 | Модуль | Описание | Интерфейс |
 |--------|----------|-----------|
 | [amplifier-i2s](./amplifier-i2s/README.md) | MAX98357A — I2S audio amplifier, 3W Mono | I2S |
+| [mic-i2s](./mic-i2s/README.md) | INMP441 — I2S MEMS microphone, omnidirectional, 24-bit | I2S |
 
 ---
 
